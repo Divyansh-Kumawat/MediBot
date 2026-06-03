@@ -1,0 +1,74 @@
+# FastAPI Backend
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Environment Variables
+python-dotenv
+
+# LangChain Ecosystem
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+
+# Mistral AI
+langchain-mistralai
+mistralai
+
+# Embeddings
+sentence-transformers
+
+# Vector Database
+faiss-cpu
+
+# Document Loaders
+pypdf
+pdfplumber
+unstructured
+
+# Data Validation
+pydantic
+
+# Database
+sqlalchemy
+alembic
+
+# HTTP Requests
+requests
+httpx
+
+
+# ChromaDB
+chromadb
+
+
+# Tokenization
+tiktoken
+
+# RAG Utilities
+numpy
+pandas
+
+# Logging & Monitoring
+loguru
+
+# Async Support
+aiofiles
+
+# Optional Medical Data Processing
+scikit-learn
+
+# Security
+python-jose[cryptography]
+passlib[bcrypt]
+
+# Testing
+pytest
+
+# CORS
+starlette
+
+# JSON Handling
+orjson
+
